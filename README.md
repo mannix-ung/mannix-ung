@@ -9,6 +9,7 @@ I like turning messy real-world data into models and dashboards that answer a cl
 - **Proto Language Recogniser**: tokenizer and recursive-descent parser for a small lambda-calculus language, with 36 unit tests
 - **Car Insurance Database Design**: entity-relationship model with 10+ entities for identifying high-risk customers
 - **Card Battle Game**: game logic in Python, plus a JavaFX GUI built with MVC
+- **[Sydney Metro Punctuality](https://github.com/mannix-ung/sydney-metro-time)** *(in progress)*: analysing 360,000 real-time arrivals (Apr–Jun 2022) to find when and where Sydney Metro runs late
 
 ### 🛠 Tech
 Python · Java · SQL · pandas · BERTopic · KNIME · Jupyter · Google Colab · Git
