@@ -1,7 +1,7 @@
 # Hi, I'm Mannix 
 
 Computing Science (Honours) student at UTS, majoring in **AI and Data Analytics** with a sub-major in Statistical Analysis.
-I like turning messy real-world data into models and dashboards that answer a clear question.
+I enjoy turning messy real-world data into models and dashboards that answer a clear question.
 
 ### Featured projects
 - **AI in Climate Research**: topic modelling (BERTopic) and citation-network analysis of 20,299 research papers
