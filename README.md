@@ -4,7 +4,7 @@ Computing Science (Honours) student at UTS, majoring in **AI and Data Analytics*
 I enjoy turning messy real-world data into models and visualisations that answer a clear question.
 
 ### Featured projects
-- **[arXiv Topic Explorer](https://github.com/mannix-ung/arxiv-topic-explorer)**: BERTopic pipeline (MiniLM → UMAP → HDBSCAN) over 7,624 stat.ML/cs.LG papers, tuned down to 32 topics, tracking which research areas are rising and falling. *Streamlit app in progress.*
+- **[arXiv Topic Explorer](https://github.com/mannix-ung/arxiv-topic-explorer)** · **[Live app](https://mannix-arxiv-topics.streamlit.app/)**: BERTopic pipeline (MiniLM → UMAP → HDBSCAN) over 7,624 stat.ML papers, tuned down to 32 topics, tracking which research areas are rising and falling, with a deployed Streamlit app to explore topics, trends and papers.
 - **[Sydney Metro Punctuality](https://github.com/mannix-ung/sydney-metro-time)**: analysed 297,000 real-time arrivals (Apr–Jun 2022); found 95% within 5 minutes and detected 6.4% of trips mis-matched in the data feed
 - **AI in Climate Research**: topic modelling (BERTopic) and citation-network analysis of 20,299 research papers
 - **Flight Delay Prediction**: KNIME classification workflow, 90th of 590 (top 16%) in a class Kaggle competition
