@@ -18,7 +18,7 @@ I enjoy turning messy real-world data into models and visualisations that answer
 </details>
 
 ### Tech
-Python · Java · SQL · pandas · BERTopic · scikit-learn · KNIME · Excel · Jupyter · Git
+Python · Java · SQL · pandas · BERTopic · scikit-learn · Streamlit · Altair · KNIME · Excel · Jupyter · Git
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/mannix-ung/) · mannix.ung17@gmail.com
